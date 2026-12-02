@@ -1,0 +1,7 @@
+# Build output
+*.exe
+*.o
+env_monitor
+
+# Runtime data (simulated EEPROM)
+eeprom_sim.bin
